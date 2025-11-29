@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">MyPortfolio.</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger"><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+        </div>
+    </nav>
+
+    <section>
+        <h2 class="section-title"><span>Layanan</span></h2>
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>Membangun website responsif dan cepat menggunakan teknologi terbaru.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h3>Mobile Apps</h3>
+                <p>Pengembangan aplikasi mobile hybrid yang berjalan di Android & iOS.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Perancangan antarmuka yang intuitif dan fokus pada pengguna.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding-top: 0;">
+        <h2 class="section-title"><span>Karya Terbaru</span></h2>
+        
+        <!-- <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="web">Website</button>
+            <button class="filter-btn" data-filter="app">Aplikasi</button>
+            <button class="filter-btn" data-filter="design">Desain</button>
+        </div> -->
+
+        <div class="grid-3">
+            <div class="gallery-item" data-category="web">
+                <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Finance App">
+             
+                <div style="background: #1e293b; height: 100%; width: 100%;"></div> 
+                <div class="gallery-overlay">
+                    <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Finance App">
+             
+                    <h3>Finance Platform</h3>
+                    <p>Web Development</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="app">
+                <div style="background: #334155; height: 100%; width: 100%;"></div>
+                <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Finance App">
+             
+                <div class="gallery-overlay">
+                    <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Finance App">
+             
+                    <h3>E wallet Tracker</h3>
+                    <p>Mobile App</p>
+                </div>
+            </div>
+         
+             <div class="gallery-item" data-category="web">
+                <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Company Profile">
+             
+                <div style="background: #1e293b; height: 100%; width: 100%;"></div>
+              
+                <div class="gallery-overlay">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Company Profile">
+             
+                    <h3>Company Profile</h3>
+                    <p>Web Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#">Github</a> <a href="#">LinkedIn</a> <a href="#">Instagram</a> </div>
+        <p>&copy; 2025 MyPortfolio. All Rights Reserved.</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
